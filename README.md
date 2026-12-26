@@ -7,6 +7,7 @@
 - Original placeholder sports coupe assembled from 3D primitives (not a licensed real-world car model).
 - Touch steering, accelerator and brake controls; WASD / arrow-key controls for desktop testing.
 - Speed and gear HUD, pause menu, camera-follow driving view.
+- Corrected forward vehicle movement so throttle follows the car's facing direction.
 - Quality toggle and mobile-responsive layout.
 - Installable web-app manifest, square app icon and service-worker caching for offline use after the first successful online load.
 
